@@ -1,6 +1,6 @@
 # sixthsense-clj
 
-`sixthsense-clj` is a Clojure dead-code finder.
+I see dead code.
 
 The goal is to report:
 - unused private vars and functions

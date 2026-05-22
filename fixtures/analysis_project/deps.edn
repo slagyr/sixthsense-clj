@@ -1,0 +1,2 @@
+{:paths ["src"]
+ :aliases {:run {:main-opts ["-m" "example.app"]}}}

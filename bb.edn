@@ -1,4 +1,5 @@
 {:paths ["src"]
+ :deps {rewrite-clj/rewrite-clj {:mvn/version "1.1.48"}}
  :tasks {sense {:requires ([sixthsense-clj.core :as sense])
-                :task (apply sense/-main *command-line-args*)}
+                 :task (apply sense/-main *command-line-args*)}
          spec {:task (clojure "-M:spec")}}}
