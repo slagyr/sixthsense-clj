@@ -1,0 +1,4 @@
+{:paths ["src"]
+ :tasks {sense {:requires ([sixthsense-clj.core :as sense])
+                :task (apply sense/-main *command-line-args*)}
+         spec {:task (clojure "-M:spec")}}}
